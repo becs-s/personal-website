@@ -1,11 +1,12 @@
 header {
   padding: 5rem;
-  background-color: aliceblue;
+  background-color: rgb(255, 221, 89);
 }
 header .title {
   text-align: center;
   font-size: 6rem;
   font-family: "Rock 3D", sans-serif, system-ui;
+  color: rgb(30, 39, 46);
 }
 header .buttons-container {
   margin: 3rem 0 0 0;
@@ -15,17 +16,18 @@ header .buttons-container {
 }
 header .buttons-container .button {
   padding: 1rem 3rem;
-  background-color: beige;
+  background-color: rgb(30, 39, 46);
   border-radius: 0.5rem;
-  border: 2px dotted black;
+  font-family: "Poiret One", sans-serif, system-ui;
 }
 header .buttons-container a {
-  color: black;
+  color: rgb(255, 221, 89);
   text-decoration: none;
 }
 
 section {
   padding: 3rem;
+  background-color: rgb(255, 221, 89);
 }
 section .box-row:nth-child(even) {
   grid-template-columns: 1fr 2fr;
@@ -52,6 +54,7 @@ section .box-row .box .text-container {
   color: white;
   text-align: right;
   width: 100%;
+  font-family: "Poiret One", sans-serif, system-ui;
 }
 section .box-row .box .text-container .title-text {
   font-size: 2rem;

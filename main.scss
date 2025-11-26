@@ -3,14 +3,20 @@ $font-title-body: "Poiret One", sans-serif, system-ui;
 $font-default-weight: 400;
 $font-default-style: normal;
 
+// colours
+$main-background-color: rgba(255, 221, 89,1.0);
+$main-contrast-color: rgba(30, 39, 46,1.0);
+$text-light: rgba(210, 218, 226,1.0);
+$text-dark: rgba(30, 39, 46,1.0);
 
 header{
     padding: 5rem;
-    background-color: aliceblue;
+    background-color: $main-background-color;
     .title{
         text-align: center;
         font-size: 6rem;
-        font-family: $font-title-header
+        font-family: $font-title-header;
+        color: $text-dark
     }
     .buttons-container{
         margin: 3rem 0 0 0;
@@ -19,12 +25,12 @@ header{
         place-items: center;
         .button{
             padding: 1rem 3rem;
-            background-color: beige;
+            background-color: $main-contrast-color;
             border-radius: 0.5rem;
-            border: 2px dotted black;
+            font-family: $font-title-body;
         }
         a {
-            color: black;
+            color: $main-background-color;
             text-decoration: none;
         }
     }
@@ -32,6 +38,7 @@ header{
 
 section{
     padding:3rem;
+    background-color: $main-background-color;
     .box-row:nth-child(even){
         grid-template-columns: 1fr 2fr;
     }
@@ -55,6 +62,7 @@ section{
                 color: white;
                 text-align:right;
                 width: 100%;
+                font-family: $font-title-body;
                 .title-text{
                     font-size: 2rem;
                     padding: 1rem;
