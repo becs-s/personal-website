@@ -1,0 +1,77 @@
+header {
+  padding: 5rem;
+  background-color: aliceblue;
+}
+header .title {
+  text-align: center;
+  font-size: 6rem;
+  font-family: "Rock 3D", sans-serif, system-ui;
+}
+header .buttons-container {
+  margin: 3rem 0 0 0;
+  display: grid;
+  grid-template-columns: 4fr 1fr 1fr 1fr 4fr;
+  place-items: center;
+}
+header .buttons-container .button {
+  padding: 1rem 3rem;
+  background-color: beige;
+  border-radius: 0.5rem;
+  border: 2px dotted black;
+}
+header .buttons-container a {
+  color: black;
+  text-decoration: none;
+}
+
+section {
+  padding: 3rem;
+}
+section .box-row:nth-child(even) {
+  grid-template-columns: 1fr 2fr;
+}
+section .box-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 1rem;
+  place-items: center;
+}
+section .box-row .box {
+  min-height: 600px;
+  background-color: blue;
+  margin: 1rem;
+  width: 100%;
+  background: linear-gradient(rgba(0, 0, 0, 0), rgba(0, 0, 0, 0.4)), url(./assets/placeholder.jpg);
+  background-size: cover;
+  background-position: center;
+  position: relative;
+}
+section .box-row .box .text-container {
+  position: absolute;
+  bottom: 0;
+  color: white;
+  text-align: right;
+  width: 100%;
+}
+section .box-row .box .text-container .title-text {
+  font-size: 2rem;
+  padding: 1rem;
+}
+section .box-row .box .text-container .subtitle-text {
+  font-size: 1rem;
+  padding: 1rem;
+}
+
+@media (max-width: 768px) {
+  header .title {
+    font-size: 4rem;
+  }
+  section .box-row {
+    grid-template-columns: 1fr;
+  }
+  section .box-row:nth-child(even) {
+    grid-template-columns: 1fr;
+  }
+}
+
+/*# sourceMappingURL=main.css.map */
